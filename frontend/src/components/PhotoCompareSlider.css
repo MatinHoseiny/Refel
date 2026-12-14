@@ -1,0 +1,113 @@
+.pcs-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    max-height: 360px;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background: var(--bg-contrast);
+    border: 1px solid var(--border-subtle);
+    cursor: ew-resize;
+    user-select: none;
+    touch-action: none;
+}
+
+.pcs-single {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    max-height: 340px;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background: var(--bg-contrast);
+    border: 1px solid var(--border-subtle);
+}
+
+.pcs-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #101318;
+    display: block;
+    pointer-events: none;
+}
+
+.pcs-before-clip {
+    position: absolute;
+    inset: 0;
+}
+
+.pcs-pill {
+    position: absolute;
+    top: 12px;
+    padding: 4px 10px;
+    border-radius: var(--radius-pill);
+    background: rgba(14, 16, 19, 0.78);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(244, 242, 237, 0.14);
+    color: #F4F2ED;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    pointer-events: none;
+}
+
+.pcs-pill-left {
+    left: 12px;
+}
+
+.pcs-pill-right {
+    right: 12px;
+    border-color: rgba(143, 192, 169, 0.45);
+    color: #8FC0A9;
+}
+
+.pcs-divider {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 1.5px;
+    background: rgba(244, 242, 237, 0.85);
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.pcs-handle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #F4F2ED;
+    color: #0E1013;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+}
+
+.pcs-empty {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 20px;
+    border-radius: var(--radius-md);
+    border: 1px dashed var(--border-medium);
+    background: var(--bg-secondary);
+    color: var(--text-muted);
+}
+
+.pcs-empty-title {
+    font-size: 0.86rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    margin-bottom: 2px;
+}
+
+.pcs-empty-sub {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+}

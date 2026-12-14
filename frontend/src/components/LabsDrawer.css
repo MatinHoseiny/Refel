@@ -1,0 +1,219 @@
+.ld-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(14, 16, 19, 0.45);
+    backdrop-filter: blur(4px);
+    z-index: 90;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.ld-drawer {
+    width: min(480px, 94vw);
+    height: 100vh;
+    background: var(--bg-primary);
+    border-left: 1px solid var(--border-medium);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    overflow-y: auto;
+    box-shadow: var(--shadow-lg);
+}
+
+.ld-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.ld-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-primary);
+}
+
+.ld-header h2 {
+    font-family: var(--font-display);
+    font-size: 1.9rem;
+    font-weight: 400;
+    line-height: 1.1;
+    margin-top: 4px;
+}
+
+.ld-close {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid var(--border-medium);
+    background: var(--bg-elevated);
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ld-close:hover {
+    color: var(--text-primary);
+    border-color: var(--border-strong);
+}
+
+.ld-privacy-note {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 12px;
+    border-radius: var(--radius-sm);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    color: var(--accent-primary);
+    font-size: 0.76rem;
+}
+
+.ld-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.ld-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 9px 14px;
+    border-radius: var(--radius-pill);
+    font-size: 0.82rem;
+    font-weight: 500;
+    border: 1px solid transparent;
+    transition: all 0.16s ease;
+}
+
+.ld-btn-primary {
+    background: var(--accent-primary);
+    color: #FAF8F4;
+}
+
+[data-theme="dark"] .ld-btn-primary {
+    color: #0E1013;
+}
+
+.ld-btn-primary:hover {
+    background: var(--accent-primary-hover);
+}
+
+.ld-btn-secondary {
+    background: var(--bg-elevated);
+    border-color: var(--border-medium);
+    color: var(--text-primary);
+    cursor: pointer;
+}
+
+.ld-btn-secondary:hover {
+    border-color: var(--border-strong);
+}
+
+.ld-btn.is-disabled {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.ld-hint {
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    line-height: 1.45;
+}
+
+.ld-hint code {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    background: var(--bg-secondary);
+    padding: 1px 5px;
+    border-radius: 4px;
+}
+
+.ld-feedback {
+    padding: 9px 12px;
+    border-radius: var(--radius-sm);
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-medium);
+    font-size: 0.78rem;
+    color: var(--text-primary);
+}
+
+.ld-form {
+    padding: 14px;
+    border-radius: var(--radius-md);
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-medium);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ld-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.ld-form input,
+.ld-form select {
+    padding: 8px 10px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-medium);
+    background: var(--bg-primary);
+    font-size: 0.82rem;
+}
+
+.ld-submit {
+    align-self: flex-end;
+}
+
+.ld-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ld-marker-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.ld-marker-bar {
+    flex: 1;
+    min-width: 0;
+}
+
+.ld-del-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.ld-del-btn:hover {
+    color: var(--status-risk);
+    background: var(--status-risk-bg);
+}
+
+.ld-empty {
+    padding: 28px 16px;
+    text-align: center;
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    border: 1px dashed var(--border-medium);
+    border-radius: var(--radius-md);
+}

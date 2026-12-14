@@ -1,0 +1,174 @@
+/* ==========================================================================
+   REFEL v2 — UNIFIED EDITORIAL DESIGN SYSTEM
+   Default: Warm Bone Ivory (#F6F3EE) matching Page 1, with Obsidian contrast
+   Optional Dark Mode: Matte Obsidian (#0E1013) + Clinical Sage (#8FC0A9)
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+    /* Warm Bone Ivory Editorial Canvas */
+    --bg-primary: #F6F3EE;
+    --bg-secondary: #EFECE5;
+    --bg-tertiary: #E7E2D8;
+    --bg-elevated: #FAF8F4;
+    --bg-glass: rgba(250, 248, 244, 0.88);
+    --bg-contrast: #0E1013;
+    --bg-contrast-elevated: #161A20;
+
+    /* Ink */
+    --text-primary: #111317;
+    --text-secondary: #525760;
+    --text-muted: #7B8089;
+    --text-inverse: #F4F2ED;
+
+    /* Signature Accents */
+    --accent-primary: #2D6A4F;
+    --accent-primary-hover: #245740;
+    --accent-sage: #8FC0A9;
+    --accent-soft: rgba(45, 106, 79, 0.09);
+    --accent-border: rgba(45, 106, 79, 0.24);
+
+    /* Semantic Signals */
+    --status-optimal: #2D6A4F;
+    --status-optimal-bg: rgba(45, 106, 79, 0.09);
+    --status-warn: #A8630C;
+    --status-warn-bg: rgba(168, 99, 12, 0.10);
+    --status-risk: #B54632;
+    --status-risk-bg: rgba(181, 70, 50, 0.10);
+
+    /* Hairline Borders & Shadows */
+    --border-subtle: rgba(17, 19, 23, 0.08);
+    --border-medium: rgba(17, 19, 23, 0.14);
+    --border-strong: rgba(17, 19, 23, 0.22);
+    --shadow-sm: 0 2px 10px rgba(17, 19, 23, 0.04);
+    --shadow-md: 0 12px 32px rgba(17, 19, 23, 0.07);
+    --shadow-lg: 0 24px 56px rgba(17, 19, 23, 0.12);
+
+    /* Typography */
+    --font-display: 'Instrument Serif', Georgia, serif;
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+    /* Radii */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+    --radius-xl: 24px;
+    --radius-pill: 999px;
+}
+
+[data-theme="dark"] {
+    --bg-primary: #0E1013;
+    --bg-secondary: #13161B;
+    --bg-tertiary: #1B2027;
+    --bg-elevated: #14181E;
+    --bg-glass: rgba(20, 24, 30, 0.88);
+    --bg-contrast: #090B0E;
+    --bg-contrast-elevated: #11151B;
+
+    --text-primary: #F4F2ED;
+    --text-secondary: #A6ACB5;
+    --text-muted: #707782;
+    --text-inverse: #0E1013;
+
+    --accent-primary: #8FC0A9;
+    --accent-primary-hover: #A2CEB9;
+    --accent-sage: #8FC0A9;
+    --accent-soft: rgba(143, 192, 169, 0.12);
+    --accent-border: rgba(143, 192, 169, 0.30);
+
+    --status-optimal: #8FC0A9;
+    --status-optimal-bg: rgba(143, 192, 169, 0.13);
+    --status-warn: #E2A958;
+    --status-warn-bg: rgba(226, 169, 88, 0.14);
+    --status-risk: #E27A66;
+    --status-risk-bg: rgba(226, 122, 102, 0.14);
+
+    --border-subtle: rgba(244, 242, 237, 0.08);
+    --border-medium: rgba(244, 242, 237, 0.15);
+    --border-strong: rgba(244, 242, 237, 0.24);
+    --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.28);
+    --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.42);
+    --shadow-lg: 0 26px 64px rgba(0, 0, 0, 0.56);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    line-height: 1.5;
+    min-height: 100vh;
+    overflow-x: hidden;
+    transition: background-color 0.22s ease, color 0.22s ease;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.font-display {
+    font-family: var(--font-display);
+    font-weight: 400;
+}
+
+.tabular-nums {
+    font-variant-numeric: tabular-nums;
+}
+
+/* Crisp custom scrollbars */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border-medium);
+    border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--border-strong);
+}
+
+/* Shared minimal spinner */
+.refel-spin {
+    animation: refelSpin 0.9s linear infinite;
+}
+
+@keyframes refelSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
